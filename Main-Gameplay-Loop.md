@@ -2,7 +2,7 @@ Before Game Begins:
 * Assign HP.
 * Shuffle Deck (D). Draw 10 cards, and mulligan (non-inclusive) once if desired. These final 10 cards comprise your initial Rotation (R).
 * Shuffle deck again and form the Add (A) row by taking the top 3 cards of the deck and placing them (faceup) besides D.
-* Initiative is determined randomly after setup. Player with initiative has the first action of the game.
+* Initiative is determined randomly after setup. Player with initiative has the first action of the game. Enter the first Standby phase.
 * Image below shows the proper configuration for the board.
 
 (image here)
