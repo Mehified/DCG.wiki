@@ -7,7 +7,11 @@ Before Game Begins:
 
 (image here)
 
+
+***
+
 Gameplay:
+
 "Standby Phase"
 * Any cards on the Board (B) that should be discarded is sent to the Cooldown pile (CD). You may also discard any cards from your Hand (H) during this step.
 * Any standby phase effects that occur happen now.
@@ -46,6 +50,8 @@ Endgame:
 * If D and A are empty, you can no longer perform adding actions. If both players run out of cards in D and A, a timeout clause is invoked to assign a winner by technical knockout (TKO).
 * The player with the highest HP total is declared victorious for TKO. If the HP of both players is the same, players will play in Sudden Death: the first player to take damage loses.
 
+
+***
 
 Multiplayer Adjustments (more than 1v1):
 - Pending.
